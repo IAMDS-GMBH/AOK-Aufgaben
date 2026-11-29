@@ -2,10 +2,10 @@
 
 > 🔗 **Repositories**
 >
-> - Übungsrepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
-> - Aufgabenrepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
+> - PetClinicRepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
+> - AufgabenRepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
 >
-> Pfadangaben: `Übungsrepository:pfad/datei` bzw. `Aufgabenrepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
+> Pfadangaben: `PetClinicRepository:pfad/datei` bzw. `AufgabenRepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
 
 **🎯 Ziel:** Einen starken Plan mit einem günstigen Modell Schritt für Schritt umsetzen, die Änderungen prüfen und eingreifen, wenn der Agent vom Kurs abkommt. Am Ende weißt du, was dich das Ergebnis gekostet hat.
 
@@ -15,7 +15,7 @@
 
 Damit alle vom selben Stand starten, arbeitest du mit dem **Referenzplan**, nicht mit deinem Plan aus Phase 1.
 
-- [ ] Kopiere `Aufgabenrepository:phase-1-plan-mode/checkpoint/docs/plans/PET-142-plan.md` nach `Übungsrepository:docs/plans/PET-142-plan.md`
+- [ ] Kopiere `AufgabenRepository:phase-1-plan-mode/checkpoint/docs/plans/PET-142-plan.md` nach `PetClinicRepository:docs/plans/PET-142-plan.md`
 - [ ] Überfliege ihn kurz: Was ist anders als in deinem Plan aus Phase 1?
 
 ## Aufgabe 2.1 – Einstellungen (~2 min)

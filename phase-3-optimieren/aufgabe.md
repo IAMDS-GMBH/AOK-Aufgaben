@@ -2,20 +2,20 @@
 
 > 🔗 **Repositories**
 >
-> - Übungsrepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
-> - Aufgabenrepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
+> - PetClinicRepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
+> - AufgabenRepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
 >
-> Pfadangaben: `Übungsrepository:pfad/datei` bzw. `Aufgabenrepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
+> Pfadangaben: `PetClinicRepository:pfad/datei` bzw. `AufgabenRepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
 
 **🎯 Ziel:** Die Umsetzung von einem zweiten Agenten mit frischem Kontext gegen die Anforderungen prüfen lassen und klären, welches Wissen dauerhaft wohin gehört: als Instruction, Skill, Agent oder ADR, auf Nutzer-, Repository- oder Unternehmensebene.
 
 ## Vorbereitung (~2 min)
 
 - [ ] **Nichts committen.** Dein Stand aus Phase 2 bleibt als Änderung im Arbeitsverzeichnis, das Review prüft genau diese Änderungen.
-- [ ] Kopiere den Ordner `Aufgabenrepository:phase-3-optimieren/checkpoint/.github` nach `Übungsrepository:.github`. Er enthält:
-  - den Agenten `review` (`Übungsrepository:.github/agents/review.agent.md`)
-  - den Skill `anforderungs-review` (`Übungsrepository:.github/skills/anforderungs-review/SKILL.md`)
-- [ ] Kopiere den Ordner `Aufgabenrepository:phase-3-optimieren/checkpoint/.review` nach `Übungsrepository:.review`. Er enthält die **Akzeptanzkriterien** des Fachbereichs (`Übungsrepository:.review/PET-142-akzeptanzkriterien.md`). Der Ordner ist von Git ausgeschlossen und erscheint nicht in deinen Änderungen.
+- [ ] Kopiere den Ordner `AufgabenRepository:phase-3-optimieren/checkpoint/.github` nach `PetClinicRepository:.github`. Er enthält:
+  - den Agenten `review` (`PetClinicRepository:.github/agents/review.agent.md`)
+  - den Skill `anforderungs-review` (`PetClinicRepository:.github/skills/anforderungs-review/SKILL.md`)
+- [ ] Kopiere den Ordner `AufgabenRepository:phase-3-optimieren/checkpoint/.review` nach `PetClinicRepository:.review`. Er enthält die **Akzeptanzkriterien** des Fachbereichs (`PetClinicRepository:.review/PET-142-akzeptanzkriterien.md`). Der Ordner ist von Git ausgeschlossen und erscheint nicht in deinen Änderungen.
 
 ---
 
@@ -97,16 +97,16 @@ Behebe nur diese Befunde und stoppe danach. Passe keine Tests an, nur damit sie 
 
 Erinnerung: In Phase 1 hat **kein** Modell die Notfall-Regel gefunden. Sie stand nirgends im Repository.
 
-- [ ] Kopiere die Ordner `Aufgabenrepository:phase-3-optimieren/checkpoint/docs/adr` und `Aufgabenrepository:phase-3-optimieren/checkpoint/docs/fachregeln` nach `Übungsrepository:docs/`:
-  - `Übungsrepository:docs/adr/`: zwei Architekturentscheidungen
-  - `Übungsrepository:docs/fachregeln/`: das Regelwerk des Fachbereichs, eine Übersicht (`README.md`) und das Dokument `besuche.md` mit den Regeln aus Phase 1
-- [ ] Ergänze in `Übungsrepository:docs/fachregeln/besuche.md` unter **Klärungen aus Rückfragen** die fachlichen Antworten aus Phase 2 (z. B. C, F, G). Unterscheide: Was gilt für **alle** Besuche (→ Fachregel)? Was gilt nur für dieses Ticket (→ bleibt in den Akzeptanzkriterien)?
-- [ ] Lege `Übungsrepository:.github/skills/fachregeln/SKILL.md` an, gern mit Copilots Hilfe. Der Skill enthält **keine Regeln**, sondern sagt, wo sie stehen und wie man sie nutzt:
+- [ ] Kopiere die Ordner `AufgabenRepository:phase-3-optimieren/checkpoint/docs/adr` und `AufgabenRepository:phase-3-optimieren/checkpoint/docs/fachregeln` nach `PetClinicRepository:docs/`:
+  - `PetClinicRepository:docs/adr/`: zwei Architekturentscheidungen
+  - `PetClinicRepository:docs/fachregeln/`: das Regelwerk des Fachbereichs, eine Übersicht (`README.md`) und das Dokument `besuche.md` mit den Regeln aus Phase 1
+- [ ] Ergänze in `PetClinicRepository:docs/fachregeln/besuche.md` unter **Klärungen aus Rückfragen** die fachlichen Antworten aus Phase 2 (z. B. C, F, G). Unterscheide: Was gilt für **alle** Besuche (→ Fachregel)? Was gilt nur für dieses Ticket (→ bleibt in den Akzeptanzkriterien)?
+- [ ] Lege `PetClinicRepository:.github/skills/fachregeln/SKILL.md` an, gern mit Copilots Hilfe. Der Skill enthält **keine Regeln**, sondern sagt, wo sie stehen und wie man sie nutzt:
   - Übersicht `docs/fachregeln/README.md` lesen und passende Dokumente nach Thema und Stichworten wählen
   - Regeln mit Nummer (z. B. FR-5) in Plan, Tests oder Review übernehmen
   - Nichts gefunden? Nachfragen statt annehmen
 - [ ] Achte auf die **`description`** im Kopf des Skills: Sie entscheidet, wann der Skill geladen wird. Nenne die Begriffe, unter denen jemand danach suchen würde (Fachregel, Fachbereich, Besuch, Termin, Buchung, Visit …)
-- [ ] Lege `Übungsrepository:.github/copilot-instructions.md` an (oder ergänze sie) mit zwei Hinweisen:
+- [ ] Lege `PetClinicRepository:.github/copilot-instructions.md` an (oder ergänze sie) mit zwei Hinweisen:
 
 ```markdown
 ## Projektwissen
@@ -116,11 +116,11 @@ Erinnerung: In Phase 1 hat **kein** Modell die Notfall-Regel gefunden. Sie stand
 
 > 💡 **Warum stehen die Regeln im Dokument und nicht im Skill?** Der Fachbereich pflegt seine Regeln an einer Stelle, die auch Menschen lesen. Der Skill bleibt gleich, wenn neue Themen dazukommen: Er weiß, *wo* er suchen muss, nicht *was* drinsteht.
 
-> 🔌 **Ausblick: Fachregeln in Confluence oder Jira.** Liegt euer Fachbereichsreglement in Confluence oder stehen Fachentscheidungen in Jira, hinterlegt ihr einen MCP-Server in `.vscode/mcp.json` (Atlassian Cloud: offizieller Rovo MCP Server; Server/Data Center: z. B. Community-Server `mcp-atlassian`, nur lesend). Der Skill bekommt dann einen Abschnitt, *wo* er dort sucht: Bereich, Labels, Komponente. Beispiel: `Aufgabenrepository:phase-3-optimieren/loesung-dateien/.vscode/mcp.json` und der letzte Abschnitt im Referenz-Skill. Nicht Teil der Übung.
+> 🔌 **Ausblick: Fachregeln in Confluence oder Jira.** Liegt euer Fachbereichsreglement in Confluence oder stehen Fachentscheidungen in Jira, hinterlegt ihr einen MCP-Server in `.vscode/mcp.json` (Atlassian Cloud: offizieller Rovo MCP Server; Server/Data Center: z. B. Community-Server `mcp-atlassian`, nur lesend). Der Skill bekommt dann einen Abschnitt, *wo* er dort sucht: Bereich, Labels, Komponente. Beispiel: `AufgabenRepository:phase-3-optimieren/loesung-dateien/.vscode/mcp.json` und der letzte Abschnitt im Referenz-Skill. Nicht Teil der Übung.
 
 ### Aufgabe 3.7 – Noch einmal planen, diesmal günstig (~10 min)
 
-- [ ] **Erst den Phase-2-Stand beiseitelegen.** Sonst findet Luna deine fertige Umsetzung und den Referenzplan im Repository und beschreibt nur noch, was schon da ist. Im Terminal des Übungsrepositorys:
+- [ ] **Erst den Phase-2-Stand beiseitelegen.** Sonst findet Luna deine fertige Umsetzung und den Referenzplan im Repository und beschreibt nur noch, was schon da ist. Im Terminal des PetClinicRepositorys:
 
 ```bash
 git stash push -u -m "Phase-2-Stand" src docs/plans
@@ -160,4 +160,4 @@ git status
 
 ➡️ Ergebnis dieser Phase: eine geprüfte und korrigierte Umsetzung mit belegtem Review, auffindbare Fachregeln mit Such-Skill und ein Plan, der zeigt, was ein günstiges Modell mit gutem Harness leistet.
 
-⭐ **Zeit übrig?** Bonusaufgaben: `Aufgabenrepository:bonus-review-ohne-skill/aufgabe.md` (Vorher-Nachher: Review ohne Agent und Skill) · `Aufgabenrepository:bonus-retro-agent/aufgabe.md` (Was hast du beigesteuert?)
+⭐ **Zeit übrig?** Bonusaufgaben: `AufgabenRepository:bonus-review-ohne-skill/aufgabe.md` (Vorher-Nachher: Review ohne Agent und Skill) · `AufgabenRepository:bonus-retro-agent/aufgabe.md` (Was hast du beigesteuert?)

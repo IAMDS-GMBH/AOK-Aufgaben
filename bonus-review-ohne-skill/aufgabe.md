@@ -2,10 +2,10 @@
 
 > 🔗 **Repositories**
 >
-> - Übungsrepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
-> - Aufgabenrepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
+> - PetClinicRepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
+> - AufgabenRepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
 >
-> Pfadangaben: `Übungsrepository:pfad/datei` bzw. `Aufgabenrepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
+> Pfadangaben: `PetClinicRepository:pfad/datei` bzw. `AufgabenRepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
 
 *Bonusaufgabe für Phase 3. Nach Aufgabe 3.4, wenn noch Zeit bleibt.*
 

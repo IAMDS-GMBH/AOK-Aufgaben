@@ -2,10 +2,10 @@
 
 > 🔗 **Repositories**
 >
-> - Übungsrepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
-> - Aufgabenrepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
+> - PetClinicRepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
+> - AufgabenRepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
 >
-> Pfadangaben: `Übungsrepository:pfad/datei` bzw. `Aufgabenrepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
+> Pfadangaben: `PetClinicRepository:pfad/datei` bzw. `AufgabenRepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
 
 **🎯 Ziel:** Den Ablauf Plan → Prüfen → Freigeben erleben, sehen, was zwei Modelle beim Planen unterschiedlich machen, und merken, welche Informationen nur du beisteuern kannst.
 
@@ -13,8 +13,8 @@
 
 ## Vorbereitung
 
-- [ ] Öffne in VS Code **nur** den Ordner des Übungsrepositorys und schließe alle Editor-Tabs
-- [ ] Lies das Ticket `Übungsrepository:docs/tickets/PET-142.md`
+- [ ] Öffne in VS Code **nur** den Ordner des PetClinicRepositorys und schließe alle Editor-Tabs
+- [ ] Lies das Ticket `PetClinicRepository:docs/tickets/PET-142.md`
 - [ ] Lies die Fachregeln unten. **Du bist heute der Fachbereich.**
 
 ## 📋 Fachregeln zu PET-142

@@ -7,8 +7,8 @@
 | Ergebnis | Wo |
 | --- | --- |
 | Zwei Reviews mit Urteil und bewerteten Befunden, dazwischen eine Korrekturrunde | `aufgabe.md`, Aufgaben 3.2 und 3.4 |
-| `copilot-instructions.md` mit Verweisen auf ADRs und Skills | `.github/copilot-instructions.md` im Übungsrepository |
-| Zwei Architekturentscheidungen | `docs/adr/` im Übungsrepository |
+| `copilot-instructions.md` mit Verweisen auf ADRs und Skills | `.github/copilot-instructions.md` im PetClinicRepository |
+| Zwei Architekturentscheidungen | `docs/adr/` im PetClinicRepository |
 | Fachregeln des Fachbereichs, ergänzt um die Klärungen aus Phase 2 | `docs/fachregeln/besuche.md` |
 | Skill, der die passenden Fachregel-Dokumente findet | `.github/skills/fachregeln/SKILL.md` |
 | Wissenslandkarte | gemeinsam an der Folie (Kartenliste: `wissenskarten.md`) |
@@ -138,7 +138,7 @@ Dazu weniger oder keine fachlichen Rückfragen, weil die Fachregeln schon dokume
 | --- | --- |
 | Agent `review` erscheint nicht im Picker | Datei unter `.github/agents/` prüfen; notfalls Inhalt der Agent-Datei als Prompt in einer neuen Session verwenden |
 | Agent liest den Skill nicht | Referenzen ansehen; `SKILL.md` per `#file:` anhängen |
-| Akzeptanzkriterien nicht gefunden | `.review/` muss im Übungsrepository liegen (nicht im Übungspaket); per `#file:` anhängen |
+| Akzeptanzkriterien nicht gefunden | `.review/` muss im PetClinicRepository liegen (nicht im Übungspaket); per `#file:` anhängen |
 | `./mvnw test` dauert lange oder scheitert am Build | Ergebnis abwarten bzw. Befund „nicht prüfbar" akzeptieren; Windows: `.\mvnw.cmd test` |
 | Agent will andere Befehle ausführen oder Dateien ändern | Ablehnen (Manual Permissions). Gutes Beispiel, warum Tools im Agenten begrenzt werden |
 | Agent sieht neue Dateien nicht | `#search/changes` im Prompt vergessen; `git status` zeigt auch ungetrackte Dateien |

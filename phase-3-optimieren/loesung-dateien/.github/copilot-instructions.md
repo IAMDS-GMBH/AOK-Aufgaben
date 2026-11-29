@@ -1,4 +1,4 @@
-# Copilot-Instructions für das Übungsrepository
+# Copilot-Instructions für das PetClinicRepository
 
 ## Arbeitsweise
 

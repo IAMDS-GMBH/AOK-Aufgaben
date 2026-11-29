@@ -2,10 +2,10 @@
 
 > 🔗 **Repositories**
 >
-> - Übungsrepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
-> - Aufgabenrepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
+> - PetClinicRepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
+> - AufgabenRepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
 >
-> Pfadangaben: `Übungsrepository:pfad/datei` bzw. `Aufgabenrepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
+> Pfadangaben: `PetClinicRepository:pfad/datei` bzw. `AufgabenRepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
 
 *Bonusaufgabe für Phase 3. Nur, wenn in der Phase noch Zeit bleibt.*
 
@@ -17,16 +17,16 @@
 ## Vorbereitung (~1 min)
 
 - [ ] **Nichts committen.** Dein Stand aus Phase 2 (ggf. mit Korrekturen aus dem Review) bleibt als Änderung im Arbeitsverzeichnis.
-- [ ] Kopiere den Ordner `Aufgabenrepository:bonus-retro-agent/checkpoint/.github` nach `Übungsrepository:.github` (vorhandene Ordner zusammenführen, nichts ersetzen). Er enthält:
-  - den Agenten `retro` (`Übungsrepository:.github/agents/retro.agent.md`)
-  - den Skill `chat-retro` (`Übungsrepository:.github/skills/chat-retro/`)
+- [ ] Kopiere den Ordner `AufgabenRepository:bonus-retro-agent/checkpoint/.github` nach `PetClinicRepository:.github` (vorhandene Ordner zusammenführen, nichts ersetzen). Er enthält:
+  - den Agenten `retro` (`PetClinicRepository:.github/agents/retro.agent.md`)
+  - den Skill `chat-retro` (`PetClinicRepository:.github/skills/chat-retro/`)
 
 ---
 
 ### Aufgabe B.1 – Chat exportieren (~3 min)
 
 - [ ] Öffne deine Umsetzungs-Session aus Phase 2
-- [ ] Befehlspalette → **„Chat: Export Chat..."** → speichern als `Übungsrepository:.chats/phase-2.json`
+- [ ] Befehlspalette → **„Chat: Export Chat..."** → speichern als `PetClinicRepository:.chats/phase-2.json`
 - [ ] Die Datei **nicht** committen
 
 ### Aufgabe B.2 – Retro-Agent laufen lassen (~7 min)
@@ -59,8 +59,8 @@ und meinen Änderungen #search/changes. Was habe ich beigesteuert, das über die
 
 ### Aufgabe B.4 – Regeln umsetzen und prüfen (~10 min)
 
-- [ ] Trage die Vorschläge mit Ziel **Instruction** und Ebene **Repository** in `Übungsrepository:.github/copilot-instructions.md` ein
-- [ ] Fachliche Entscheidungen (Ziel **Skill**) ergänzen die Klärungen in `Übungsrepository:docs/fachregeln/besuche.md`, falls du die Fachregeln in Phase 3 schon kopiert hast
+- [ ] Trage die Vorschläge mit Ziel **Instruction** und Ebene **Repository** in `PetClinicRepository:.github/copilot-instructions.md` ein
+- [ ] Fachliche Entscheidungen (Ziel **Skill**) ergänzen die Klärungen in `PetClinicRepository:docs/fachregeln/besuche.md`, falls du die Fachregeln in Phase 3 schon kopiert hast
 - [ ] Neue Session, Modus **Interactive**, Modell **GPT-6 Luna**, **ohne** Regeln im Prompt:
 
 ```text

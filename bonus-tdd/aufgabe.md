@@ -2,10 +2,10 @@
 
 > 🔗 **Repositories**
 >
-> - Übungsrepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
-> - Aufgabenrepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
+> - PetClinicRepository: <https://github.com/IAMDS-GMBH/AOK-GithubCopilot-JAVA-Schulung>
+> - AufgabenRepository: <https://github.com/IAMDS-GMBH/AOK-Aufgaben>
 >
-> Pfadangaben: `Übungsrepository:pfad/datei` bzw. `Aufgabenrepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
+> Pfadangaben: `PetClinicRepository:pfad/datei` bzw. `AufgabenRepository:pfad/datei` (jeweils ab Wurzel des Repositorys).
 
 *Bonusaufgabe zu Phase 1/2. Nach Aufgabe 2.5, wenn noch Zeit bleibt.*
 
@@ -15,10 +15,10 @@
 
 ## Aufgabe TDD.0 – Startpunkt (~3 min)
 
-Deine Phase-2-Session und ihre Änderungen brauchst du in Phase 3 noch. Deshalb arbeitest du hier in einer **zweiten, frischen Kopie** des Übungsrepositorys.
+Deine Phase-2-Session und ihre Änderungen brauchst du in Phase 3 noch. Deshalb arbeitest du hier in einer **zweiten, frischen Kopie** des PetClinicRepositorys.
 
 - [ ] Öffne die zweite Kopie `uebungsrepo-tdd` (aus dem Übungspaket) in einem **eigenen** IDE-Fenster
-- [ ] Kopiere `Aufgabenrepository:bonus-tdd/checkpoint/docs/plans/PET-142-plan-tdd.md` nach `Übungsrepository:docs/plans/PET-142-plan-tdd.md`
+- [ ] Kopiere `AufgabenRepository:bonus-tdd/checkpoint/docs/plans/PET-142-plan-tdd.md` nach `PetClinicRepository:docs/plans/PET-142-plan-tdd.md`
 - [ ] Überfliege ihn: Was ist anders als beim Referenzplan aus Phase 2?
 
 ## Aufgabe TDD.1 – Testliste prüfen (~5 min)
@@ -55,7 +55,7 @@ Führe danach ./mvnw test -Dtest=VisitValidatorTests aus und berichte, welche Te
 - [ ] Trage ein: ____ Tests rot, ____ Tests grün
 - [ ] **Welche Tests sind schon grün, obwohl noch keine Logik existiert? Warum?**
 
-> 🛟 **Nicht fertig geworden?** Kopiere `VisitRepository.java`, `VisitValidator.java` und `VisitValidatorTests.java` aus `Aufgabenrepository:bonus-tdd/checkpoint/src/` an dieselben Stellen unter `Übungsrepository:src/`. Öffne die Testdatei aber **erst nach TDD.1**, sie enthält die Lösung der Lücken.
+> 🛟 **Nicht fertig geworden?** Kopiere `VisitRepository.java`, `VisitValidator.java` und `VisitValidatorTests.java` aus `AufgabenRepository:bonus-tdd/checkpoint/src/` an dieselben Stellen unter `PetClinicRepository:src/`. Öffne die Testdatei aber **erst nach TDD.1**, sie enthält die Lösung der Lücken.
 
 ## Aufgabe TDD.3 – Tests einfrieren (~2 min)
 

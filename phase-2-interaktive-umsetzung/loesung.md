@@ -6,8 +6,8 @@
 
 | Ergebnis | Wo |
 | --- | --- |
-| Umgesetzter, **nicht committeter** Code zu PET-142 | Arbeitsverzeichnis des Übungsrepositorys |
-| Referenzplan | `docs/plans/PET-142-plan.md` im Übungsrepository |
+| Umgesetzter, **nicht committeter** Code zu PET-142 | Arbeitsverzeichnis des PetClinicRepositorys |
+| Referenzplan | `docs/plans/PET-142-plan.md` im PetClinicRepository |
 | Dein Eingriffs-Protokoll (was der Agent zusätzlich tat, deine Eingriffe, Rückfragen) | `aufgabe.md`, Aufgabe 2.3 |
 | Deine Kostensumme Phase 1 + 2 | `aufgabe.md`, Aufgabe 2.5 |
 | Deine Umsetzungs-Session mit dem Regel-Block | Chat-Verlauf (in Phase 3 für die Korrekturrunde weiterverwendet) |
