@@ -53,11 +53,11 @@ Für **jeden** Schritt des Plans:
   - [ ] Wurden Tests gelöscht, deaktiviert oder abgeschwächt?
   - [ ] Wurde ohne Auftrag committet?
 - [ ] Greife ein, wo nötig: **stoppen**, **per Prompt korrigieren** oder über einen **Checkpoint zurücksetzen**
-- [ ] **Stellt der Agent eine Rückfrage:** passende Antwort unten unter **Rückfragen** aufklappen und damit antworten
+- [ ] Beantworte eventuelle Rückfragen: passende Antwort unten unter **Rückfragen** aufklappen und damit antworten. Mit dem Referenzplan fragt der Agent oft gar nicht nach, das ist in Ordnung.
 
 Führe Buch:
 
-| Schritt | Was der Agent getan hat, das nicht im Plan stand | Dein Eingriff | Rückfrage (A–H) |
+| Schritt | Was der Agent getan hat, das nicht im Plan stand | Dein Eingriff | Rückfrage (A–H, falls gestellt) |
 | --- | --- | --- | --- |
 | 1 | | | |
 | 2 | | | |

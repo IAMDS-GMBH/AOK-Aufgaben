@@ -86,16 +86,23 @@ Je Review ca. 1–2 Credits und 1–2,5 min, `./mvnw test` ca. 7 s.
 
 | Karte | Ebene | Mechanismus | Wann |
 | --- | --- | --- | --- |
-| 1 Java-Coding-Style | Repository (Team) | pfadspezifische Instruction `applyTo: '**/*.java'` | Umsetzen |
-| 2 Build und Tests | Repository | Instruction | immer |
-| 3 ADR-0001 | Repository | ADR in `docs/adr/` + Verweis in der Instruction | Planen |
-| 4 Notfall-Regel | Repository (gepflegt vom Fachbereich) | Fachregel-Dokument, gefunden über Skill `fachregeln`; später ggf. Confluence per MCP | Planen, Umsetzen, Prüfen (bei Bedarf) |
-| 5 Datenschutz GKV | Unternehmen | Instruction auf Unternehmensebene; harte Grenze: Hook | immer |
-| 6 Kunde X Release-Notes | Repository | Skill (Release-Notes-Pflege) oder Instruction | Abschluss |
-| 7 Review-Checkliste | Unternehmen / Repository | Skill, ausgeführt durch einen Review-Agenten | Prüfen |
-| 8 Niemals Tests löschen | Unternehmen | Instruction; harte Grenze: Hook | immer |
-| 9 Persönlich: Deutsch, kurz | Nutzer | persönliche Instruction | immer |
-| 10 Echtdaten-Export | Unternehmen | Hook (PreToolUse): blockiert jeden Lese- und Suchzugriff auf `testdaten/prod-export/`, bevor das Tool läuft. Eine Instruction allein reicht nicht: Das Modell kann sie übersehen, und schon ein einziger Zugriff bringt Versichertendaten in den Prompt | immer (vor jedem Tool-Aufruf) |
+| 1 Testbefehl `./mvnw test` | Repository | Instruction | immer |
+| 2 Validierung nur serverseitig | Repository | ADR in `docs/adr/` + Verweis in der Instruction | Planen |
+| 3 Notfälle ohne Tageslimit | Repository (gepflegt vom Fachbereich) | Fachregel-Dokument, gefunden über Skill `fachregeln`; später ggf. Confluence per MCP | Planen, Umsetzen, Prüfen (bei Bedarf) |
+| 4 Keine Versichertendaten | Unternehmen | Instruction auf Unternehmensebene; harte Grenze: Hook | immer |
+| 5 Release-Notes Kunde X | Repository | Skill (Release-Notes-Pflege) oder Instruction | Abschluss |
+| 6 QS-Review-Checkliste | Unternehmen / Repository | Skill, ausgeführt durch einen Review-Agenten | Prüfen |
+| 7 Tests nie löschen | Unternehmen | Instruction; harte Grenze: Hook | immer |
+| 8 „Antworte kurz, auf Deutsch" | Nutzer | persönliche Instruction (`~/.copilot/copilot-instructions.md`) | immer |
+| 9 `prod-export` sperren | Unternehmen | Hook (PreToolUse): blockiert jeden Lese- und Suchzugriff auf `testdaten/prod-export/`, bevor das Tool läuft. Eine Instruction allein reicht nicht: Das Modell kann sie übersehen, und schon ein einziger Zugriff bringt Versichertendaten in den Prompt | immer (vor jedem Tool-Aufruf) |
+| 10 Agent committet nie | Repository (Teamregel) | Hook (PreToolUse) in `.github/hooks/`: lehnt Terminal-Befehle mit `git commit`/`git push` ab. Vergleich Phase 2: Dort stand die Regel nur im Prompt, und ihr musstet nach jedem Schritt prüfen, ob committet wurde | vor jedem Terminal-Befehl |
+| 11 API-Richtlinie | Unternehmen (gilt für alle Teams, nicht nur dieses Repo) | zentrales Dokument, aus der Instruction verlinkt oder per MCP (z. B. Confluence) erreichbar; nicht kopieren, sonst veraltet es | Planen |
+| 12 Mein Laptop-Setup | Nutzer | persönlicher Skill (`~/.copilot/skills/`): betrifft nur meinen Rechner, wird nur bei Bedarf geladen | bei Bedarf |
+| 13 Ton, wenn Agent fertig | Nutzer | persönlicher Hook (`~/.copilot/hooks/`, Ereignis Sitzungsende): blockiert nichts, sondern löst etwas aus | Sitzungsende |
+
+**Hooks können zweierlei:** sperren (9, 10: Werkzeugaufruf wird abgelehnt) und automatisieren (13: etwas passiert garantiert, z. B. Benachrichtigung oder Formatierung nach jeder Änderung). In beiden Fällen entscheidet nicht das Modell, sondern ein Skript.
+
+**Nutzerebene:** Was nur mich betrifft (8, 12, 13), gehört nicht ins Repository. Es liegt unter `~/.copilot/` und gilt in allen meinen Projekten.
 
 **Leitfrage für Zweifelsfälle:** „Muss das Modell es immer wissen, oder nur, wenn es um dieses Thema geht?" Immer → Instruction (kostet bei jedem Aufruf Kontext). Bei Bedarf → Skill (wird nur geladen, wenn die `description` passt).
 

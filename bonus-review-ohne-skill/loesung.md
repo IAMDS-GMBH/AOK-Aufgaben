@@ -17,7 +17,7 @@
 ## Einordnung
 
 - **Der Agent** begrenzt, was passieren darf (Tools, Modell): Er kann gar nicht „mal eben" korrigieren.
-- **Der Skill** legt fest, wie gründlich geprüft wird (Vorgehen, Belegpflicht, Ausgabeformat). Er ist der Teil, den man ins eigene Team übernimmt – die Review-Checkliste der QS (Wissenskarte 7) als Skill.
+- **Der Skill** legt fest, wie gründlich geprüft wird (Vorgehen, Belegpflicht, Ausgabeformat). Er ist der Teil, den man ins eigene Team übernimmt – die Review-Checkliste der QS (Wissenskarte 6) als Skill.
 - **Die Akzeptanzkriterien** bestimmen, wogegen geprüft wird. Ohne sie (Variante) prüft auch das beste Setup nur gegen das Ticket – und das Ticket kennt die Notfall-Regel nicht.
 
 ## Wenn der Skill trotzdem geladen wird
